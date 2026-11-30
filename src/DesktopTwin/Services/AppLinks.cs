@@ -9,8 +9,11 @@ namespace DesktopTwin.Services;
 /// </summary>
 public static class AppLinks
 {
-    /// <summary>GitHub 仓库，格式 owner/repo。</summary>
-    public const string Repository = "batvbs/DesktopTwin";
+    /// <summary>当前维护的 GitHub 仓库，格式 owner/repo。</summary>
+    public const string Repository = "MadeSpark/DesktopTwin";
+
+    /// <summary>原始上游仓库，仅用于来源追踪，不作为本仓库的 Issue 或下载地址。</summary>
+    public const string UpstreamRepository = "batvbs/DesktopTwin";
 
     /// <summary>Issues 列表。</summary>
     public const string Issues = "https://github.com/" + Repository + "/issues";

@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: 使用与排查说明
-    url: https://github.com/batvbs/DesktopTwin/blob/main/docs/troubleshooting.md
+    url: https://github.com/MadeSpark/DesktopTwin/blob/main/docs/troubleshooting.md
     about: 连接失败、密码不对、鼠标不能转视角等问题，先看这里
   - name: 讨论区
-    url: https://github.com/batvbs/DesktopTwin/issues
+    url: https://github.com/MadeSpark/DesktopTwin/issues
     about: 经验分享、环境兼容性反馈（仓库暂未开启 Discussions，请直接发 Issue）
