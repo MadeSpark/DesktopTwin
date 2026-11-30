@@ -5,6 +5,9 @@
 同一台电脑、同一个 Windows 用户，同时开两份全屏程序——一份在你原来的桌面上，一份在窗口里。
 窗口里的那一份有自己的任务栏、自己的桌面、自己的键鼠焦点，不会抢走你正在用的鼠标。
 
+> **仓库来源：** 本仓库是从 [batvbs/DesktopTwin](https://github.com/batvbs/DesktopTwin) 的 `72f3a32` 继续开发的独立后续版本，
+> 不是官方上游，也不代表上游维护者认可本仓库的改动。来源链、基线提交和许可证说明见 [SOURCE.md](SOURCE.md)。
+>
 > 本项目把开源项目 [BetterGI](https://github.com/babalae/better-genshin-impact) 中的「桌面分身」功能抽取为独立软件，
 > 只保留与分身相关的部分，不包含任何游戏自动化功能。代码源自 BetterGI，遵循 GPL-3.0。
 
